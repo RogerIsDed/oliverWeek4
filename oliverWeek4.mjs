@@ -17,9 +17,9 @@ function calculateCircumference(radius) {
 // NB! last name (not full name)
 // Task 6
 // Fix the following code
-https: function f(ps) {
+function f(ps) {
   var o = [];
-  for (var i = 0; i < 10; i++)
+  for (let i = 0; i < ps.length; i++)
     o.push({ firstName: ps[i].split(" ")[0], lastName: ps[i].split(" ")[1] });
   return o;
 }
