@@ -6,6 +6,21 @@ function calculateCircumference(radius) {
 // Task 1
 // Create a list (array) "people" and populate it with the names from
 //github.com/MM-203/misc/blob/main/text/names.txt
+
+const people = [
+  "John Smith",
+  "Emily Johnson",
+  "Michael Brown",
+  "Sarah Davis",
+  "David Wilson",
+  "Laura Martinez",
+  "James Anderson",
+  "Olivia Taylor",
+  "Daniel Thomas",
+  "Sophia Moore",
+];
+
+console.log(people);
 // Task 2
 // Output all the names in the list people
 // Task 3
