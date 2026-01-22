@@ -23,6 +23,11 @@ const people = [
 console.log(people);
 // Task 2
 // Output all the names in the list people
+
+for (let i = 0; i < people.length; i++) {
+  console.log(people[i]);
+}
+
 // Task 3
 // Output only the longest name in the list people
 // Task 4
