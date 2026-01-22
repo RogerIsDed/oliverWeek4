@@ -67,11 +67,21 @@ sortedByLastNameLength.forEach((name) => console.log(name));
 
 // Task 6
 // Fix the following code
+
 function f(ps) {
-  var o = [];
-  for (let i = 0; i < ps.length; i++)
-    o.push({ firstName: ps[i].split(" ")[0], lastName: ps[i].split(" ")[1] });
+  const o = [];
+
+  for (let i = 0; i < ps.length; i++) {
+    const parts = ps[i].split(" ");
+    o.push({
+      firstName: parts[0],
+      lastName: parts[1]
+    });
+  }
+
   return o;
 }
-people = f(people);
-console.log(people);
+
+const peopleObjects = f(people);
+console.log("People as objects:");
+console.log(peopleObjects);
