@@ -44,6 +44,12 @@ console.log("The Longest name is:", longestName);
 
 // Task 4
 // Output all the names in alphabetical order.
+
+const sortedPeople = [...people].sort();
+
+console.log("The names in alphabetical order is:");
+sortedPeople.forEach((name) => console.log(name));
+
 // Task 5
 // Output all the names in order from longest to shortest last name.
 // NB! last name (not full name)
