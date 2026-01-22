@@ -30,6 +30,18 @@ for (let i = 0; i < people.length; i++) {
 
 // Task 3
 // Output only the longest name in the list people
+
+
+let longestName = people[0];
+
+for (let i = 1; i < people.length; i++) {
+  if (people[i].length > longestName.length) {
+    longestName = people[i];
+  }
+}
+
+console.log("The Longest name is:", longestName);
+
 // Task 4
 // Output all the names in alphabetical order.
 // Task 5
